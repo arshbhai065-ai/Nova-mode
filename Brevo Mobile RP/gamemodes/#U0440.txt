@@ -1,0 +1,9 @@
+CMD:askin(playerid)
+{
+	if(GetPlayerAdminEx(playerid) < 1) return 1;
+
+    SetPlayerSkin(playerid, 122);
+	SendClientMessage(playerid, 0xCECECEF, "Вы установили себе скин администратора!");
+    return true;
+
+}

@@ -1,0 +1,5 @@
+; Copy to mysql.ini and set your private database credentials.
+host=YOUR_MYSQL_HOST
+user=YOUR_MYSQL_USER
+db=YOUR_MYSQL_DATABASE
+pass=YOUR_MYSQL_PASSWORD
